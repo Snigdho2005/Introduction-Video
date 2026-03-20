@@ -1,1 +1,1 @@
-Video Introduction about MySelf (23BCE11609)
+Video Introduction about myself (Snigdhajyoti Rakshit - 23BCE11609)
